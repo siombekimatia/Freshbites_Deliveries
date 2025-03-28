@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order - FRESHBITES Deliveries</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Place Your Order</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="Order Page.html">Order</a></li>
+                <li><a href="Contact Page.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <section>
+        <h2>Browse & Order</h2>
+        <p>Select from a variety of restaurants, grocery stores, or home-cooked meals.</p>
+        <input type="text" id="orderSearch" placeholder="Search for food or groceries...">
+        <button id="searchOrder">Search</button>
+    
+        <div class="order-list">
+            <label for="orderSelect">Choose an order:</label>
+            <select id="orderSelect">
+                <option value=""disabled selected>Select an item</option>
+                <option value="burger">Cheese Burger - $5.99</option>
+                <option value="pizza">Pepperoni Pizza - $8.99</option>
+                <option value="sushi">Sushi Platter - $12.99</option>
+                <option value="pasta">Pasta Alfredo - $7.99</option>
+            </select>
+        </div>
+    </section>
+    
+    <!-- Order Popup -->
+    <div id="orderPopup" class="popup">
+        <div class="popup-content">
+            <span class="close" id="closeOrderPopup">&times;</span>
+            <h2>Order Details</h2>
+            <img id="orderImage" src="" alt="Selected Order" width="200">
+            <p id="orderPrice"></p>
+        </div>
+    </div>
+    
+    
+    <footer>
+        <p>&copy; 2025 FRESHBITES Deliveries. All Rights Reserved. Fresh Deliveries Since 2024</p>
+    </footer>
+</body>
+</html>
