@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FRESHBITES Deliveries</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <header>
+        <h1>FRESHBITES Deliveries</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html" class ="cta">Home</a></li>
+                <li><a href="Order Page.html" class ="cta">Order</a></li>
+                <li><a href="Contact Page.html" class="cta">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <section id="home">
+        <h2>Welcome to FRESHBITES</h2>
+        <input type="text" placeholder="Search for restaurants, groceries, or home-cooked meals..." id="search-bar">
+        <div class="quick-links">
+            <button id="openSignup">Sign Up</button>
+
+            <div id="signupPopup" class="popup">
+                <div class="popup-content">
+                    <span class="close" id="closeSignup">&times;</span>
+                    <h2>Sign Up</h2>
+                    <form id="signupForm">
+                        <label for="signup-username">Username:</label>
+                        <input type="text" id="signup-username" name="username" required>
+        
+                        <label for="signup-email">Email:</label>
+                        <input type="email" id="signup-email" name="email" required>
+        
+                        <label for="signup-password">Password:</label>
+                        <input type="password" id="signup-password" name="password" required>
+        
+                        <button type="submit">Register</button>
+                    </form>
+                </div>
+            </div>
+        
+<!-- Log In Button -->
+<button id="openLogIn">Log In</button>
+
+<!-- Log In Popup -->
+<div id="loginPopup" class="popup">
+    <div class="popup-content">
+        <span class="close" id="closeLogIn">&times;</span>
+        <h2>Log In</h2>
+        <form id="loginForm">
+            <label for="loginEmail">Email:</label>
+            <input type="email" id="loginEmail" name="email" required>
+
+            <label for="loginPassword">Password:</label>
+            <input type="password" id="loginPassword" name="password" required>
+
+            <button type="submit">Log In</button>
+        </form>
+    </div>
+</div>
+
+<!-- Track Order Button -->
+<button id="openTrackOrder">Track Order</button>
+
+<!-- Track Order Popup -->
+<div id="trackOrderPopup" class="popup">
+    <div class="popup-content">
+        <span class="close" id="closeTrackOrder">&times;</span>
+        <h2>Track Your Order</h2>
+        <ul id="orderList">
+            <li>Order #001 - Preparing</li>
+            <li>Order #002 - Out for Delivery</li>
+            <li>Order #003 - Delivered</li>
+        </ul>
+        <a href="Order Page.html"><button>Go to Orders</button></a>
+    </div>
+</div>
+    </section>
+    
+    <section id="order">
+        <h2>Place Your Order</h2>
+        <p>Select from a variety of restaurants, grocery stores, or home-cooked meals.</p>
+        <a href="Order Page.html">
+            <button>Browse & Order</button>
+        </a>
+    </section>
+    
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>For support, vendor assistance, or business inquiries, reach out to us.</p>
+        <a href="Contact Page.html">
+            <button>Talk to Us</button>
+        </a>
+    </section>
+    
+    <footer>
+        <p>&copy; 2025 FRESHBITES Deliveries. All Rights Reserved. Fresh Deliveries Since 2024</p>
+    </footer>
+    
+</body>
+</html>
